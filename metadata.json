@@ -1,0 +1,6 @@
+{
+  "name": "Shanvi",
+  "description": "Futuristic Hindi and English AI assistant inspired by JARVIS with voice commands, Gemini AI, camera vision, and Android device controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
